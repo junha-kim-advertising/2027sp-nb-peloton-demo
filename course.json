@@ -6,7 +6,8 @@
     "instructor": {
       "username": "junha-kim-marketing",
       "display": "Prof. Kim"
-    }
+    },
+    "auth_url": ""
   },
   "team": {
     "repo": "2027sp-nb-peloton-demo",
