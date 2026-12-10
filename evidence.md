@@ -17,4 +17,5 @@ In a real team site, the Source column holds a link. This sample uses descriptio
 
 1. One row per source. Do not combine sources.
 2. Write what the source shows, not what you hoped it would show.
-3. If a source turns out to be outdated, keep the row and add "outdated" to the What it shows column.
+3. 4. Test edit from the student workflow.
+4. If a source turns out to be outdated, keep the row and add "outdated" to the What it shows column.
