@@ -17,7 +17,7 @@ Two candidates, still under discussion.
 | A current Peloton instructor | Familiar voice inside the classes the owner would take | Can host the first Second Ride class | Reads as the insider culture our target avoids |
 | A returning member, not a celebrity | Looks like the target, an owner who stopped and came back | Embodies Second Ride directly | Less recognizable, needs more media weight |
 
-Current lean is the returning member. Final call at Thursday's meeting.
+Current lean is the returning member. Final call at Thursday's meeting. The team vote so far is 3 to 2.
 
 ## Pivot line
 
