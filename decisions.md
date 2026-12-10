@@ -4,7 +4,6 @@ One row per decision. Add a row the same day the team decides something, even a 
 
 | ID | Week | Area | What we thought before | What changed it | What we chose | What it cost | Proposed by | Status |
 |---|---|---|---|---|---|---|---|---|
-| D7 | 9 | Objective | Endorser undecided between an instructor and a returning member | TEST entry from the student run through | A returning member as the endorser | The instructor option | @junha-kim-marketing | Proposed |
 | D6 | 9 | Endorser | A celebrity athlete would add reach | Week 9 reading on source credibility. Our target distrusts aspirational fitness figures | Choosing between a Peloton instructor and a returning member | Not decided yet | Priya S. | Proposed |
 | D5 | 7 | Big idea | Ride Together, a campaign about the member community | Studio critique of four executions. Two reused the community imagery our target finds alienating | Second Ride, built around returning and secondhand riders | Dropped two executions and the Week 7 tagline | Daniel K. | Agreed |
 | D4 | 6 | Objective | Raise awareness among lapsed owners | Checkpoint Pitch 1 question. Awareness is not measurable for our target without a baseline | Conversion objective, marked provisional until Week 11 | We still need a baseline count | Hana C. | Draft |
