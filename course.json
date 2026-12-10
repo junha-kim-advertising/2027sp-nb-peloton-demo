@@ -1,23 +1,133 @@
 {
-  "generated": "",
   "course": {
     "title": "Introduction to Advertising",
     "org": "rbs-advertising",
     "timezone": "America/New_York",
-    "instructor": { "username": "junha-kim-marketing", "display": "Prof. Kim" }
+    "instructor": {
+      "username": "junha-kim-marketing",
+      "display": "Prof. Kim"
+    }
   },
-  "team": { "repo": "team-site-template", "name": "Team site template", "brand": "", "semester": "", "campus": "" },
-  "members": [],
-  "sections": [
-    { "id": "home", "title": "Home", "status": "open" },
-    { "id": "decisions", "title": "Decision log", "status": "open" },
-    { "id": "brief", "title": "Creative brief", "status": "open" },
-    { "id": "milestones", "title": "Weekly milestones", "status": "open" },
-    { "id": "evidence", "title": "Evidence library", "status": "open" },
-    { "id": "ai-log", "title": "AI use log", "status": "open" },
-    { "id": "meetings", "title": "Meeting log", "status": "open" },
-    { "id": "feedback", "title": "Feedback", "status": "open" },
-    { "id": "pitch", "title": "Pitch room", "status": "open" }
+  "team": {
+    "repo": "2027sp-nb-peloton-demo",
+    "name": "Team Peloton (demo)",
+    "brand": "Peloton",
+    "semester": "2027 Spring",
+    "campus": "New Brunswick"
+  },
+  "members": [
+    {
+      "username": "",
+      "display": "Maya L."
+    },
+    {
+      "username": "",
+      "display": "Daniel K."
+    },
+    {
+      "username": "",
+      "display": "Priya S."
+    },
+    {
+      "username": "",
+      "display": "Luis R."
+    },
+    {
+      "username": "",
+      "display": "Hana C."
+    }
   ],
-  "tasks": []
+  "sections": [
+    {
+      "id": "home",
+      "title": "Home",
+      "status": "open"
+    },
+    {
+      "id": "decisions",
+      "title": "Decision log",
+      "status": "open"
+    },
+    {
+      "id": "brief",
+      "title": "Creative brief",
+      "status": "readonly"
+    },
+    {
+      "id": "milestones",
+      "title": "Weekly milestones",
+      "status": "open"
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence library",
+      "status": "open"
+    },
+    {
+      "id": "ai-log",
+      "title": "AI use log",
+      "status": "open"
+    },
+    {
+      "id": "meetings",
+      "title": "Meeting log",
+      "status": "open"
+    },
+    {
+      "id": "feedback",
+      "title": "Feedback",
+      "status": "open"
+    },
+    {
+      "id": "pitch",
+      "title": "Pitch room",
+      "status": "closed"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "week07",
+      "title": "Big idea in one sentence",
+      "section": "milestones",
+      "file": "week07.md",
+      "opens": "2027-03-01 09:00",
+      "due": "2027-03-04 23:59",
+      "status": "closed",
+      "editable": false,
+      "instructions": "Test the idea against memorable valuable and deliverable."
+    },
+    {
+      "id": "week08",
+      "title": "AI executions and studio critique memo",
+      "section": "milestones",
+      "file": "week08.md",
+      "opens": "2027-03-08 09:00",
+      "due": "2027-03-11 23:59",
+      "status": "closed",
+      "editable": false,
+      "instructions": "Four or more executions across two formats."
+    },
+    {
+      "id": "week09",
+      "title": "Endorser and message decision",
+      "section": "milestones",
+      "file": "week09.md",
+      "opens": "2027-03-15 09:00",
+      "due": "2027-03-18 23:59",
+      "status": "open",
+      "editable": true,
+      "instructions": "Make the fit argument for one endorser."
+    },
+    {
+      "id": "week10",
+      "title": "Channel plan and one piece of content",
+      "section": "milestones",
+      "file": "week10.md",
+      "opens": "2027-03-29 09:00",
+      "due": "2027-04-01 23:59",
+      "status": "upcoming",
+      "editable": false,
+      "instructions": "Paid owned and earned with one real piece of content."
+    }
+  ]
 }
