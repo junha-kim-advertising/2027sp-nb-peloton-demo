@@ -18,7 +18,7 @@ Peloton's most devoted members are also the reason prospective members find the 
 
 ## 3. Objective
 
-Convert 4 percent of identified nonsubscribing owners to paid membership within six months of launch. Provisional, to be sharpened in Week 11.
+Convert 4 percent of identified nonsubscribing owners to paid membership within six months of launch. Provisional, to be sharpened in Week 11. Test of a locked page.
 
 ## 4. Target audience
 
