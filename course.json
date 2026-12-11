@@ -77,8 +77,8 @@
       "opens_at": "2027-03-01T09:00:00-05:00",
       "due_at": "2027-03-04T23:59:00-05:00",
       "late": true,
-      "status": "closed",
-      "editable": false,
+      "status": "open",
+      "editable": true,
       "instructions": "Test the idea against memorable, valuable, and deliverable."
     },
     {
@@ -92,8 +92,8 @@
       "opens_at": "2027-03-08T09:00:00-05:00",
       "due_at": "2027-03-11T23:59:00-05:00",
       "late": false,
-      "status": "closed",
-      "editable": false,
+      "status": "open",
+      "editable": true,
       "instructions": "Four or more executions across two formats."
     },
     {
@@ -122,8 +122,8 @@
       "opens_at": "2027-03-29T09:00:00-04:00",
       "due_at": "2027-04-01T23:59:00-04:00",
       "late": true,
-      "status": "upcoming",
-      "editable": false,
+      "status": "open",
+      "editable": true,
       "instructions": "Paid, owned, and earned, with one real piece of content."
     }
   ]
